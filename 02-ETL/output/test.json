@@ -1,0 +1,20 @@
+[
+    {
+        "Ime":"Ana",
+        "Godine":25,
+        "Grad":"Zagreb",
+        "Plaća":1000.2
+    },
+    {
+        "Ime":"Marko",
+        "Godine":30,
+        "Grad":"Split",
+        "Plaća":900.3
+    },
+    {
+        "Ime":"Ivana",
+        "Godine":22,
+        "Grad":"Rijeka",
+        "Plaća":1500.5
+    }
+]

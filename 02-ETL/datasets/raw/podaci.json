@@ -1,0 +1,49 @@
+{
+  "korisnici": [
+    {
+      "id": 1,
+      "ime": "Ana",
+      "prezime": "Kovač",
+      "email": "ana.kovac@example.com",
+      "godine": 28,
+      "grad": "Zagreb",
+      "aktivan": true
+    },
+    {
+      "id": 2,
+      "ime": "Marko",
+      "prezime": "Horvat",
+      "email": "marko.horvat@example.com",
+      "godine": 35,
+      "grad": "Split",
+      "aktivan": true
+    },
+    {
+      "id": 3,
+      "ime": "Petra",
+      "prezime": "Babić",
+      "email": "petra.babic@example.com",
+      "godine": 42,
+      "grad": "Rijeka",
+      "aktivan": false
+    },
+    {
+      "id": 4,
+      "ime": "Ivan",
+      "prezime": "Novak",
+      "email": "ivan.novak@example.com",
+      "godine": 31,
+      "grad": "Osijek",
+      "aktivan": true
+    },
+    {
+      "id": 5,
+      "ime": "Luka",
+      "prezime": "Jurić",
+      "email": "luka.juric@example.com",
+      "godine": 26,
+      "grad": "Zadar",
+      "aktivan": true
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+[
+    {
+        "id":1,
+        "datum":"2025-01-10",
+        "proizvod":"Laptop",
+        "količina":2.0,
+        "cijena":950.0,
+        "PDV":237.5
+    },
+    {
+        "id":2,
+        "datum":"2025-01-11",
+        "proizvod":"Monitor",
+        "količina":1.0,
+        "cijena":180.0,
+        "PDV":45.0
+    }
+]

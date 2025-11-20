@@ -1,0 +1,32 @@
+[
+    {
+        "Grad":"Zagreb",
+        "Proizvod":"Laptop",
+        "Ukupna_Cijena":2200,
+        "Broj_Narudzbi":2
+    },
+    {
+        "Grad":"Rijeka",
+        "Proizvod":"Laptop",
+        "Ukupna_Cijena":1500,
+        "Broj_Narudzbi":1
+    },
+    {
+        "Grad":"Split",
+        "Proizvod":"Mobitel",
+        "Ukupna_Cijena":800,
+        "Broj_Narudzbi":1
+    },
+    {
+        "Grad":"Split",
+        "Proizvod":"Tablet",
+        "Ukupna_Cijena":600,
+        "Broj_Narudzbi":1
+    },
+    {
+        "Grad":"Zagreb",
+        "Proizvod":"Mobitel",
+        "Ukupna_Cijena":500,
+        "Broj_Narudzbi":1
+    }
+]

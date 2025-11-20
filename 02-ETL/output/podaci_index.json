@@ -1,0 +1,17 @@
+{
+    "0":{
+        "ID":1,
+        "Ime":"Ana",
+        "Godine":25
+    },
+    "1":{
+        "ID":2,
+        "Ime":"Marko",
+        "Godine":30
+    },
+    "2":{
+        "ID":3,
+        "Ime":"Ivana",
+        "Godine":22
+    }
+}

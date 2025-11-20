@@ -1,0 +1,118 @@
+{
+  "korisnici": [
+    {
+      "id": 1,
+      "ime": "Ana",
+      "prezime": "Kovač",
+      "email": "ana.kovac@example.com",
+      "godine": 28,
+      "grad": "Zagreb",
+      "aktivan": true
+    },
+    {
+      "id": 2,
+      "ime": "Marko",
+      "prezime": "Horvat",
+      "email": "marko.horvat@example.com",
+      "godine": 35,
+      "grad": "Split",
+      "aktivan": true
+    },
+    {
+      "id": 3,
+      "ime": "Petra",
+      "prezime": "Babić",
+      "email": "petra.babic@example.com",
+      "godine": 42,
+      "grad": "Rijeka",
+      "aktivan": false
+    },
+    {
+      "id": 4,
+      "ime": "Ivan",
+      "prezime": "Novak",
+      "email": "ivan.novak@example.com",
+      "godine": 31,
+      "grad": "Osijek",
+      "aktivan": true
+    },
+    {
+      "id": 5,
+      "ime": "Luka",
+      "prezime": "Jurić",
+      "email": "luka.juric@example.com",
+      "godine": 26,
+      "grad": "Zadar",
+      "aktivan": true
+    }
+  ],
+  "proizvodi": [
+    {
+      "id": 101,
+      "naziv": "Laptop",
+      "cijena": 4500.00,
+      "kategorija": "Elektronika",
+      "dostupno": 15
+    },
+    {
+      "id": 102,
+      "naziv": "Tipkovnica",
+      "cijena": 250.00,
+      "kategorija": "Elektronika",
+      "dostupno": 43
+    },
+    {
+      "id": 103,
+      "naziv": "Monitor",
+      "cijena": 1200.00,
+      "kategorija": "Elektronika",
+      "dostupno": 8
+    },
+    {
+      "id": 104,
+      "naziv": "Miš",
+      "cijena": 150.00,
+      "kategorija": "Elektronika",
+      "dostupno": 67
+    },
+    {
+      "id": 105,
+      "naziv": "Slušalice",
+      "cijena": 350.00,
+      "kategorija": "Audio",
+      "dostupno": 22
+    }
+  ],
+  "narudzbe": [
+    {
+      "id": 1001,
+      "korisnik_id": 1,
+      "proizvod_id": 101,
+      "kolicina": 1,
+      "datum": "2024-11-10",
+      "status": "isporučeno"
+    },
+    {
+      "id": 1002,
+      "korisnik_id": 2,
+      "proizvod_id": 102,
+      "kolicina": 2,
+      "datum": "2024-11-12",
+      "status": "u_obradi"
+    },
+    {
+      "id": 1003,
+      "korisnik_id": 4,
+      "proizvod_id": 105,
+      "kolicina": 1,
+      "datum": "2024-11-15",
+      "status": "poslano"
+    }
+  ],
+  "statistika": {
+    "ukupno_korisnika": 5,
+    "ukupno_proizvoda": 5,
+    "ukupno_narudzbi": 3,
+    "prosjek_cijena": 1290.00
+  }
+}

@@ -1,0 +1,7 @@
+{
+    "ime": "Ana",
+    "prezime": "Horvat",
+    "godine": 25,
+    "grad": "Zagreb",
+    "jezici": ["Python", "JavaScript", "SQL"]
+}
